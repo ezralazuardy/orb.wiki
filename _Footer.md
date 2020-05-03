@@ -1,0 +1,1 @@
+**Orb Wiki** is licensed under [MIT License](https://github.com/ezralazuardy/orb/blob/master/LICENSE).
