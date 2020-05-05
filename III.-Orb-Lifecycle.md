@@ -14,7 +14,9 @@ class MainActivity : AppCompatActivity(), OrbListener {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-        Orb.with(this).setListener(this)
+        Orb.with(this).setListener(this).observe {
+            // do something awesome..
+        }
     }
 
     // here you should override the OrbListener method
@@ -26,7 +28,9 @@ or, you can apply the OrbListener directly by create it's new instance :
 ```kotlin
 Orb.with(this).setListener(object : OrbListener() {
     // here you should override the OrbListener method
-})
+}).observe {
+    // do something awesome..
+}
 ```
 
 ## Spot The OrbListener
