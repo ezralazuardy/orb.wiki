@@ -1,4 +1,4 @@
-## 1. Creating Orb
+## Creating Orb
 To start to use Orb, first of all you need to create the instance. Since Orb class have closed constructor, the only way to create a new instance is by using ```with()``` function. This function takes your current context as parameter.
 
 ```kotlin
@@ -9,7 +9,7 @@ This instance creation of Orb is recommended to be done in the ```onCreate()``` 
 
 **Tips**: you can declare Orb as global, by defining a global lateinit variable, and pass the new Orb instance to that variable in the ```onCreate()``` method.
 
-## 2. Observing Orb
+## Observing Orb
 To start receiving the current device network state, you can call the ```observe()``` method from Orb instance.
 
 ```kotlin
@@ -47,7 +47,7 @@ orb.observe {
 }
 ```
 
-## 3. Stopping Orb
+## Stopping Orb
 Uhm.., what if I don't need Orb anymore, and want to stop it?. Here the ```stop()``` method will help you do that.
 
 ```kotlin
@@ -56,7 +56,7 @@ orb.stop() // will stop the Orb instance
 
 Please note that you don't need to stop the Orb manually to prevent memory leak or else. Orb can do it without your help, since it's lifecycle-aware. So, consider to not using ```stop()``` if you don't really need it. You wouldn't get a new **OrbResponse** again (even when the device network has changed) if you've stopped the Orb.
 
-## 4. Restarting Orb
+## Restarting Orb
 If your Orb has stopped after using ```stop()``` method, you still can restart your Orb by calling ```observe()``` again.
 
 ```kotlin
