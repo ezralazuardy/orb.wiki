@@ -26,7 +26,7 @@ To determine the type of network currently connected to the device is by using O
 | OrbType.BLUETOOTH  | 16+                   | The device is connected to a [Bluetooth](https://developer.android.com/reference/android/net/NetworkCapabilities#TRANSPORT_BLUETOOTH) network     |
 | OrbType.CELULLAR   | 16+                   | The device is connected to a [Celullar](https://developer.android.com/reference/android/net/NetworkCapabilities#TRANSPORT_CELLULAR) network      |
 | OrbType.ETHERNET   | 16+                   | The device is connected to a [Ethernet](https://developer.android.com/reference/android/net/NetworkCapabilities#TRANSPORT_ETHERNET) network      |
-| OrbType.LO_WPAN    | 21+                   | The device is connected to a [LoWPAN](https://developer.android.com/reference/android/net/NetworkCapabilities#TRANSPORT_LOWPAN) network      |
+| OrbType.LOWPAN    | 21+                   | The device is connected to a [LoWPAN](https://developer.android.com/reference/android/net/NetworkCapabilities#TRANSPORT_LOWPAN) network      |
 | OrbType.VPN        | 16+                   | The device is connected to a [VPN](https://developer.android.com/reference/android/net/NetworkCapabilities#TRANSPORT_VPN) network      |
 | OrbType.WIFI       | 16+                   | The device is connected to a [Wi-Fi](https://developer.android.com/reference/android/net/NetworkCapabilities#TRANSPORT_WIFI) network      |
 | OrbType.WIFI_AWARE | 21+                   | The device is connected to a [Wi-Fi Aware](https://developer.android.com/reference/android/net/NetworkCapabilities#TRANSPORT_WIFI_AWARE) network      |
