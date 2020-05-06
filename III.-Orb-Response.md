@@ -1,4 +1,4 @@
-When you call ```observe()``` method, it will return an **OrbResponse** object (accessible by keyword **it** by default) when each time Orb detecting a network change events in the device.
+When you call ```observe()``` method, Orb will return an **OrbResponse** object (accessible by keyword **it** by default) when each time Orb detecting a network change events in the device.
 
 This object hold some properties as follows:
 
